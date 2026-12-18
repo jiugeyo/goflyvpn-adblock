@@ -1,3 +1,13 @@
+# ⚠️ 已迁移至新仓库：[\`jiugeyo/LSPosed-hook-hub\`](https://github.com/jiugeyo/LSPosed-hook-hub)
+
+本仓库（goflyvpn-adblock）仅保留归档，不再维护。GoFlyVPN 去广告逻辑已迁移到 **Hook Hub**（单 APK 多应用 Hook 合集）的 1.0.0 版本：
+
+- 新仓库：https://github.com/jiugeyo/LSPosed-hook-hub
+- Hook 清单与兼容矩阵：https://github.com/jiugeyo/LSPosed-hook-hub/blob/main/HOOKS.md
+- 新仓库 Release：https://github.com/jiugeyo/LSPosed-hook-hub/releases
+
+---
+
 # GoFlyVPN-AdBlock
 
 LSPosed 模块：去除 GoFlyVPN（`com.ambrose.overwall`，针对 6.1.0 / versionCode 94）的广告弹窗、横幅与原生广告。
