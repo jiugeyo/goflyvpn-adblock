@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">GoFlyVPN 去广告</string>
+    <string name="xposed_desc">去除 GoFlyVPN 的插屏广告弹窗、横幅广告与原生广告（LSPosed 模块）</string>
+</resources>
